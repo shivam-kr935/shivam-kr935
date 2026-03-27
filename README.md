@@ -1,5 +1,5 @@
 # 👋 Hi, I'm Shivam Kumar!  
-💡 **Data Scientist | AI & ML Enthusiast**  
+💡 **Data Analyst | AI & ML Enthusiast**  
 🚀 Passionate about solving real-world problems using data.  
 
 ## 🔧 Technical Skills  
