@@ -1,15 +1,66 @@
-# 👋 Hi, I'm Shivam Kumar!  
-💡 **Data Analyst | AI & ML Enthusiast**  
-🚀 Passionate about solving real-world problems using data.  
+👋 Hi, I'm Shivam Kumar
 
-## 🔧 Technical Skills  
-- **Programming:** Python, SQL  
-- **Machine Learning:** Scikit-Learn, TensorFlow, NLP, Deep Learning  
-- **Data Analysis:** Pandas, NumPy, Matplotlib, Seaborn  
-- **MLOps & AI:** Generative AI, Agentic AI, Git  
+📊 Data Analyst | SQL | Python | Excel | Power BI
 
-## 📊 Experience  
-- **PwC** (6 months) - Financial Data Analysis using SQL, Python, Alteryx, and Monarch.  
+I am passionate about transforming raw data into meaningful insights that support business decisions. I enjoy working with datasets, identifying trends, solving business problems, and communicating insights through data analysis and visualization.
+
+🛠️ Technical Skills
+
+Programming & Querying
+
+Python
+
+SQL (MySQL, SQL Server)
+
+Data Analysis & Manipulation
+
+Excel (Pivot Tables, XLOOKUP, VLOOKUP, Power Query)
+
+Pandas
+
+NumPy
+
+Data Visualization
+
+Power BI
+
+Matplotlib
+
+Seaborn
+
+Data Analytics Skills
+
+Data Cleaning & Preprocessing
+
+Exploratory Data Analysis (EDA)
+
+Data Aggregation
+
+Statistical Analysis
+
+Business Reporting
+
+Data Visualization
+
+KPI Analysis
+
+Tools
+
+Jupyter Notebook
+
+Git & GitHub
+
+Alteryx
+
+Monarch
+
+💼 Professional Experience
+
+PwC | 6 Months
+
+Worked on financial data analysis using SQL, Python, Alteryx, and Monarch.
+
+Gained exposure to data processing and analytical workflows. 
 
 ## 📫 Let's Connect!  
 - 🔗 [LinkedIn](https://www.linkedin.com/in/shivam-kumar-299656297)  
